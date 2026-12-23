@@ -8,11 +8,19 @@ This repository contains pure Markdown specification files with two 1:1 aligned 
 
 ## Showcase
 
-| Input: 2D Schematic | Output: 3D Render (`Nano Banana 3`) |
-| :---: | :---: |
-| <img src="examples/schematic-2d.jpg" alt="Input 2D Schematic" width="320" /> | <img src="examples/render-3d-nano-banana3.jpg" alt="Output 3D Render by Nano Banana 3" width="520" /> |
+**Input: 2D Schematic**
 
-*Example above generated using this skill with **Nano Banana 3** (hybrid rendering workflow: vertical 2D schematic automatically laid flat onto a seamless light studio tabletop, with distinct instrument silhouettes, converging post-lens beams, and 2D vector typography).*
+<p align="center">
+  <img src="examples/schematic-2d.jpg" alt="Input 2D Schematic" width="320" />
+</p>
+
+**Outputs: 3D Renders (Side-by-Side Across Image Models)**
+
+| `Nano Banana 3` | `ChatGPT Images 2.6` |
+| :---: | :---: |
+| <img src="examples/render-3d-nano-banana3.jpg" alt="Output 3D Render by Nano Banana 3" width="440" /> | <img src="examples/render-3d-chatgpt-images-2.6.jpg" alt="Output 3D Render by ChatGPT Images 2.6" width="440" /> |
+
+*Both 3D figures above were generated from the same vertical 2D schematic using this skill with **Nano Banana 3** (left) and **ChatGPT Images 2.6** (right)—automatically laid flat onto a seamless light studio tabletop, with distinct instrument silhouettes, converging post-lens beams, and 2D vector typography.*
 
 ---
 
@@ -49,7 +57,8 @@ This repository contains pure Markdown specification files with two 1:1 aligned 
 .
 ├── examples/
 │   ├── schematic-2d.jpg                     # Example 2D schematic input
-│   └── render-3d-nano-banana3.jpg           # Example 3D render output (Nano Banana 3)
+│   ├── render-3d-nano-banana3.jpg           # Example 3D render output (Nano Banana 3)
+│   └── render-3d-chatgpt-images-2.6.jpg     # Example 3D render output (ChatGPT Images 2.6)
 ├── optical-schematics/                      # English skill (recommended default)
 │   ├── SKILL.md                             # Entry routing, hybrid pipeline, red lines, physics checklist & verification
 │   └── references/

@@ -8,11 +8,19 @@
 
 ## 效果展示
 
-| 输入：二维原理图 | 输出：三维示意图（`Nano Banana 3` 绘制） |
-| :---: | :---: |
-| <img src="examples/schematic-2d.jpg" alt="输入二维原理图" width="320" /> | <img src="examples/render-3d-nano-banana3.jpg" alt="Nano Banana 3 绘制的三维示意图" width="520" /> |
+**输入：二维原理图**
 
-*以上示例由本技能配合 **Nano Banana 3** 绘制（竖排二维原理图自动放平到浅灰白无缝水平影棚台面，四类仪器外观清晰区分、成像透镜后光束自然汇聚、二维矢量层统一叠字）。*
+<p align="center">
+  <img src="examples/schematic-2d.jpg" alt="输入二维原理图" width="320" />
+</p>
+
+**输出：三维示意图（不同生图模型并列对比）**
+
+| `Nano Banana 3` 绘制 | `ChatGPT Images 2.6` 绘制 |
+| :---: | :---: |
+| <img src="examples/render-3d-nano-banana3.jpg" alt="Nano Banana 3 绘制的三维示意图" width="440" /> | <img src="examples/render-3d-chatgpt-images-2.6.jpg" alt="ChatGPT Images 2.6 绘制的三维示意图" width="440" /> |
+
+*以上两张三维示意图均由同一张竖排二维原理图经本技能生成，分别采用 **Nano Banana 3**（左）与 **ChatGPT Images 2.6**（右）绘制——均自动放平到浅灰白无缝水平影棚台面，四类仪器外观清晰区分、成像透镜后光束自然汇聚、二维矢量层统一叠字。*
 
 ---
 
@@ -49,7 +57,8 @@
 .
 ├── examples/
 │   ├── schematic-2d.jpg                     # 示例二维原理图输入
-│   └── render-3d-nano-banana3.jpg           # 示例三维成品图输出（Nano Banana 3 绘制）
+│   ├── render-3d-nano-banana3.jpg           # 示例三维成品图输出（Nano Banana 3 绘制）
+│   └── render-3d-chatgpt-images-2.6.jpg     # 示例三维成品图输出（ChatGPT Images 2.6 绘制）
 ├── optical-schematics/                      # 英文版技能（默认推荐）
 │   ├── SKILL.md                             # 入口路由、混合渲染流水线、红线、物理核对表与交付验收
 │   └── references/
