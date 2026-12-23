@@ -6,7 +6,13 @@
 
 本仓库仅包含纯 Markdown 规则文件，提供结构与规则 1:1 对齐的**英文版**（`optical-schematics/`）与**中文版**（`optical-schematics-zh-CN/`）两套技能。
 
-<!-- 示例对比图展示位：确认效果图后可将 2D 原理图与 3D 成品图放入 examples/ 并在此插入 Markdown 图片或对比表 -->
+## 效果展示
+
+| 输入：二维原理图 | 输出：三维示意图（`Nano Banana 3` 绘制） |
+| :---: | :---: |
+| <img src="examples/schematic-2d.jpg" alt="输入二维原理图" width="320" /> | <img src="examples/render-3d-nano-banana3.jpg" alt="Nano Banana 3 绘制的三维示意图" width="520" /> |
+
+*以上示例由本技能配合 **Nano Banana 3** 绘制（竖排二维原理图自动放平到浅灰白无缝水平影棚台面，四类仪器外观清晰区分、成像透镜后光束自然汇聚、二维矢量层统一叠字）。*
 
 ---
 
@@ -41,6 +47,9 @@
 
 ```text
 .
+├── examples/
+│   ├── schematic-2d.jpg                     # 示例二维原理图输入
+│   └── render-3d-nano-banana3.jpg           # 示例三维成品图输出（Nano Banana 3 绘制）
 ├── optical-schematics/                      # 英文版技能（默认推荐）
 │   ├── SKILL.md                             # 入口路由、混合渲染流水线、红线、物理核对表与交付验收
 │   └── references/
