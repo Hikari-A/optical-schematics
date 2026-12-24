@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 An Agent Skill for optics and physics experimental illustrations—covering standalone scientific figures, paper and report schematics, 3D tabletop beam-path renders, and optical component asset catalogs.
 
-This repository contains pure Markdown specification files with two 1:1 aligned editions: **English** (`optical-schematics/`) and **Simplified Chinese** (`optical-schematics-zh-CN/`).
+This repository contains pure Markdown specification files for the **`optical-schematics/`** skill (maintained in English for consistent agent execution), accompanied by bilingual documentation (`README.md` and `README.zh-CN.md`).
 
 ## Showcase
 
@@ -59,7 +59,7 @@ This repository contains pure Markdown specification files with two 1:1 aligned 
 │   ├── schematic-2d.jpg                     # Example 2D schematic input
 │   ├── render-3d-nano-banana3.jpg           # Example 3D render output (Nano Banana 3)
 │   └── render-3d-chatgpt-images-2.6.jpg     # Example 3D render output (ChatGPT Images 2.6)
-├── optical-schematics/                      # English skill (recommended default)
+├── optical-schematics/                      # Agent skill (English)
 │   ├── SKILL.md                             # Entry routing, hybrid pipeline, red lines, physics checklist & verification
 │   └── references/
 │       ├── optical-geometry.md              # 3D geometry, tabletop/light-sheet/layered layout, prisms, beam shapes & occlusion checks
@@ -69,23 +69,23 @@ This repository contains pure Markdown specification files with two 1:1 aligned 
 │       ├── principle-and-apparatus.md       # Simple beam paths, photo-to-schematic conversion, sample insets & readout workflows
 │       ├── components-and-layout.md         # Clean 2D component drawing, side-by-side state comparisons & layer hierarchy
 │       └── optical-component-dictionary.md  # Anti-lookalike rules, 30 component/instrument visual prototypes, anchors & catalog export
-└── optical-schematics-zh-CN/                # Simplified Chinese skill (1:1 aligned in structure and rules)
-    ├── SKILL.md
-    └── references/
+├── README.md                                # English documentation
+├── README.zh-CN.md                          # Simplified Chinese documentation
+└── LICENSE                                  # MIT License
 ```
 
 ---
 
 ## Installation & Usage
 
-> **Note**: Both the English and Chinese editions share the skill identifier `name: optical-schematics`. **Install only one edition** in a given skills directory to avoid name collisions. If your agent tool requires the folder name to match the `name` field in frontmatter, rename `optical-schematics-zh-CN/` to `optical-schematics/` when installing the Chinese edition.
-
 ### 1. Install the Skill
 
-Clone or download this repository, then copy either `optical-schematics/` (English) or `optical-schematics-zh-CN/` (Simplified Chinese) into your tool's skills directory:
+Clone or download this repository, then copy `optical-schematics/` into your tool's skills directory:
 
 - **Project-level examples**: `<your-project>/.agents/skills/`, `<your-project>/.claude/skills/`, or `<your-project>/.codex/skills/` (check your tool's current documentation)
 - **Global examples**: Place into your agent tool's global `skills/` directory (check your tool's current documentation)
+
+> Prompts in Chinese or other languages work directly with the English `SKILL.md`: conversational replies follow your language automatically, while in-figure labels default to English unless specified otherwise.
 
 ### 2. Example Prompts
 

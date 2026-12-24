@@ -4,7 +4,7 @@
 
 面向光学与物理实验的科研插图 Agent Skill，用于制作独立科研图片、论文与报告原理图、三维台面光路渲染图与光学器件素材图鉴。
 
-本仓库仅包含纯 Markdown 规则文件，提供结构与规则 1:1 对齐的**英文版**（`optical-schematics/`）与**中文版**（`optical-schematics-zh-CN/`）两套技能。
+本仓库仅包含纯 Markdown 规则文件，提供 **`optical-schematics/`** 英文版技能本体（面向 Agent 统一维护），并配有中英文双语说明文档（`README.md` 与 `README.zh-CN.md`）。
 
 ## 效果展示
 
@@ -59,7 +59,7 @@
 │   ├── schematic-2d.jpg                     # 示例二维原理图输入
 │   ├── render-3d-nano-banana3.jpg           # 示例三维成品图输出（Nano Banana 3 绘制）
 │   └── render-3d-chatgpt-images-2.6.jpg     # 示例三维成品图输出（ChatGPT Images 2.6 绘制）
-├── optical-schematics/                      # 英文版技能（默认推荐）
+├── optical-schematics/                      # 技能本体（英文版）
 │   ├── SKILL.md                             # 入口路由、混合渲染流水线、红线、物理核对表与交付验收
 │   └── references/
 │       ├── optical-geometry.md              # 三维几何、台面/光片/分层布局、棱镜构造、光束形态与遮挡校验
@@ -69,23 +69,23 @@
 │       ├── principle-and-apparatus.md       # 简单光路画法、实物转绘、样品放大窗与读出流程组合
 │       ├── components-and-layout.md         # 简洁二维部件画法、双栏状态对照布局与图层规范
 │       └── optical-component-dictionary.md  # 仪器防撞脸法则、30 类器件/仪器视觉原型、锚点与图鉴导出
-└── optical-schematics-zh-CN/                # 中文版技能（与英文版结构及规则 1:1 对齐）
-    ├── SKILL.md
-    └── references/
+├── README.md                                # 英文说明文档
+├── README.zh-CN.md                          # 简体中文说明文档
+└── LICENSE                                  # MIT 开源协议
 ```
 
 ---
 
 ## 安装与使用
 
-> **注意**：英文版与中文版的 `name` 均为 `optical-schematics`，**请按偏好二选一安装**，不要同时放入同一个技能根目录以免同名冲突。若所用 Agent 工具要求技能文件夹名与 frontmatter 中的 `name` 完全一致，安装中文版时请将 `optical-schematics-zh-CN/` 重命名为 `optical-schematics/`。
-
 ### 1. 安装技能
 
-克隆或下载本仓库后，将 `optical-schematics/`（英文版）或 `optical-schematics-zh-CN/`（中文版）复制到对应工具的技能目录中：
+克隆或下载本仓库后，将 `optical-schematics/` 复制到对应工具的技能目录中：
 
 - **项目级技能目录示例**：`<your-project>/.agents/skills/`、`<your-project>/.claude/skills/` 或 `<your-project>/.codex/skills/`（以你所用工具当前文档为准）
 - **全局技能目录示例**：按你所用 Agent 工具的全局 `skills/` 目录放入即可（以你所用工具当前文档为准）
+
+> 直接使用中文或其他语言提问即可触发英文版 `SKILL.md`：对话回复会自动跟随你的语言，图内标注默认使用英文（如需中文标注，在对话中说明即可）。
 
 ### 2. 使用示例
 
